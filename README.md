@@ -1,8 +1,34 @@
 # design-skills
 
-A personal library of agent skills, design guides, and saved articles.
+A personal library of agent skills, design guides, saved articles, and an archived gallery of design posts from X.
 
 Each skill lives at `skills/<slug>/SKILL.md`. Each design guide lives in `guides/<slug>/`. Each saved article lives in `articles/<slug>/`, with figures in an `images/` folder beside the markdown when the article has them.
+
+The React gallery at the repo root presents 65 archived X bookmarks. Post text, extracted tips, author avatars, images, and videos live in `public/archive/`, so the collection stays readable if the original posts disappear.
+
+## Gallery app
+
+Vite + React + TypeScript. The default view is a masonry gallery. Switch to the tips reader for a scannable list of extracted tips. Filter by tip or showcase, by category, or search titles, tips, original post text, authors, and tags. Open any card for the full media, tips, quoted post, linked resources, and a link back to X.
+
+```bash
+npm install
+npm run dev
+```
+
+Build a static site with `npm run build`. Preview that build with `npm run preview`. Asset URLs are base-aware, so `public/archive/` resolves in local development, `vite preview`, and static hosts such as Vercel.
+
+Check that every archived `src`, `poster`, and `avatar` path exists:
+
+```bash
+npm run verify:archive
+```
+
+| Path | Contents |
+| --- | --- |
+| `public/archive/posts.json` | All 65 posts: title, kind, category, tips, original text, quoted posts, links, tags, and local media paths |
+| `public/archive/media/<post_id>/` | Local avatar, images, videos, GIFs, and poster frames for each post |
+
+## Skills, guides, and articles
 
 | Item | Description | Source |
 | --- | --- | --- |

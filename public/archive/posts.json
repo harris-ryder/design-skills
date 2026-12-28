@@ -1,0 +1,2464 @@
+[
+  {
+    "id": "2136203006785822774",
+    "handle": "thecuvii",
+    "authorName": "Cuvii",
+    "avatar": "media/2136203006785822774/avatar.jpg",
+    "date": "2026-12-24T20:51:00Z",
+    "url": "https://x.com/thecuvii/status/2136203006785822774",
+    "category": "Typography",
+    "kind": "tip",
+    "title": "Typography notes: hierarchy, spacing, line length and type scales",
+    "tips": [
+      "Hierarchy: build it with styling (size, weight, colour) and with space (indentation, position, spacing). Don't pull every lever at once. Headings and body can share size, weight and colour if the spacing sets them apart. Put more space above a heading than below it, so it groups with the text that follows.",
+      "Proximity instead of dividers: keep less space inside a group than between groups (for example 4px between a label and its description, 24px between settings). The author banned dividers in AGENTS.md because agents add one after nearly every row.",
+      "Line length: cap the column so the lowercase alphabet fits across it 2–3 times. That's about 45–65ch, and Tailwind prose uses 65ch. Use ch so the measure scales with font size. Wider columns need more line height.",
+      "Line height: too little can clip descenders inside overflow: hidden buttons.",
+      "Rag and wrapping: use text-wrap: balance on headings and text-wrap: pretty on body text to avoid a single short word on the last line. Use &nbsp; to keep two words together. On landing pages, keep phrases intact and give each sentence its own line.",
+      "Choosing a typeface: judge it on a full screen, not the foundry specimen. Check that I, l and 1 can be told apart at small sizes, and that \"rn\" doesn't read as \"m\". Use a mono font, or font-variant-numeric: tabular-nums, for code, shortcuts and version numbers.",
+      "Perceived size: the same font-size looks bigger on fonts with a larger x-height (Inter 16px looks bigger than Halant 16px). Inline code often needs to be set slightly smaller than the body text around it (14px Paper Mono next to 16px Inter).",
+      "Type scales: dense UIs need finer steps at the small end. Craft Agents steps 11→16px by 1px, and Linear's base is 15px with 13, 12 and 11px below it. A suggested starting set is 11, 13, 14 and 15px, tuned with real text.",
+      "Font loading: a fallback font with different metrics causes layout shift when the web font swaps in. Subset fonts, or use unicode-range.",
+      "Rag tools: Good Rag for left-aligned text, Justif for justified text."
+    ],
+    "text": "同样是 16px，为什么有的字体看起来就是大一号？\n\n标题和正文怎么拉开层级，行高字距怎么调，中英文怎么混排，还有字体怎么挑、字号怎么定？\n\n我们来聊一聊。\n\nhttps://cuvii.dev/notes/typography",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "cuvii.dev/notes/typography",
+        "url": "https://cuvii.dev/notes/typography"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2136203006785822774/card.jpg",
+        "width": 800,
+        "height": 419,
+        "alt": "Link preview: Typography / Notes by Cuvii",
+        "linkPreview": true
+      }
+    ],
+    "tags": [
+      "typography",
+      "spacing",
+      "hierarchy",
+      "css"
+    ]
+  },
+  {
+    "id": "2136361322527010936",
+    "handle": "anmold_s",
+    "authorName": "Anmoldeep Singh",
+    "avatar": "media/2136361322527010936/avatar.jpg",
+    "date": "2026-12-25T07:20:05Z",
+    "url": "https://x.com/anmold_s/status/2136361322527010936",
+    "category": "Typography",
+    "kind": "tip",
+    "title": "The invisible work of typography",
+    "tips": [
+      "Good typography is invisible. It's about getting small details right (size, line height, spacing, line length), not finding the perfect font.",
+      "Smaller body text needs more line height. The sites measured used about 1.3–1.7 for body text, and large headings can go below 1. Tracking is tighter on large text and looser on small uppercase labels.",
+      "Body text is rarely pure black or white. Use off-black, navy or softened white.",
+      "Intermediate weights (420, 510, 590) give a quieter hierarchy than jumping from regular to bold.",
+      "Use fewer sizes with a consistent scale. Give headings more space above than below.",
+      "OpenType features refine details. Use rem so text respects the reader's browser font-size setting."
+    ],
+    "text": "Really nice work, Thank you for the reference!\n\nhttps://anmoldeep.dev/writing/invisible-work-of-typography",
+    "quotedPost": {
+      "handle": "thecuvii",
+      "authorName": "Cuvii",
+      "url": "https://x.com/thecuvii/status/2136203006785822774",
+      "text": "同样是 16px，为什么有的字体看起来就是大一号？\n\n标题和正文怎么拉开层级，行高字距怎么调，中英文怎么混排，还有字体怎么挑、字号怎么定？\n\n我们来聊一聊。\n\nhttps://cuvii.dev/notes/typography"
+    },
+    "links": [
+      {
+        "label": "anmoldeep.dev/writing/invisible-work-of-typography",
+        "url": "https://anmoldeep.dev/writing/invisible-work-of-typography"
+      },
+      {
+        "label": "cuvii.dev/notes/typography (quoted post)",
+        "url": "https://cuvii.dev/notes/typography"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2136361322527010936/card.jpg",
+        "width": 800,
+        "height": 419,
+        "alt": "Link preview: Invisible Work of Typography",
+        "linkPreview": true
+      }
+    ],
+    "tags": [
+      "typography",
+      "line-height",
+      "variable-fonts"
+    ]
+  },
+  {
+    "id": "2135534102979678347",
+    "handle": "rafcespedes",
+    "authorName": "rafael",
+    "avatar": "media/2135534102979678347/avatar.jpg",
+    "date": "2026-12-23T00:33:01Z",
+    "url": "https://x.com/rafcespedes/status/2135534102979678347",
+    "category": "Typography",
+    "kind": "tip",
+    "title": "Font roles in the rueca identity",
+    "tips": [
+      "Drop a display font that is \"impossible to work with\" from headlines. Keep it only for the wordmark, use a workhorse sans (Geist) for headlines, and a mono serif for accents. Give each font a clear role."
+    ],
+    "text": "rueca artifacts\n\nhad to drop the headline font because it was impossible to work with. the rueca wordmark keeps it, geist takes the headlines, and a mono serif handles the accents\n\nmore artifacts, components and website soon",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2135534102979678347/01.mp4",
+        "width": 2160,
+        "height": 2700,
+        "poster": "media/2135534102979678347/01-poster.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/2135534102979678347/02.jpg",
+        "width": 1639,
+        "height": 2048
+      },
+      {
+        "type": "video",
+        "src": "media/2135534102979678347/03.mp4",
+        "width": 1280,
+        "height": 1600,
+        "poster": "media/2135534102979678347/03-poster.jpg"
+      },
+      {
+        "type": "video",
+        "src": "media/2135534102979678347/04.mp4",
+        "width": 2160,
+        "height": 2700,
+        "poster": "media/2135534102979678347/04-poster.jpg"
+      }
+    ],
+    "tags": [
+      "typography",
+      "branding",
+      "fonts"
+    ]
+  },
+  {
+    "id": "2122344454636081317",
+    "handle": "rsms",
+    "authorName": "Rasmus Andersson",
+    "avatar": "media/2122344454636081317/avatar.jpg",
+    "date": "2026-11-16T15:02:03Z",
+    "url": "https://x.com/rsms/status/2122344454636081317",
+    "category": "Typography",
+    "kind": "tip",
+    "title": "Allo: a free, open-source rounded Inter",
+    "tips": [
+      "Allo is a free, open-source \"rounded Inter\" with variable weight and roundness, automatic optical sizing and true obliques."
+    ],
+    "text": "A really nice “rounded Inter” from Josh. Fun website too!",
+    "quotedPost": {
+      "handle": "joshpuckett",
+      "authorName": "joshpuckett",
+      "url": "https://x.com/joshpuckett/status/2122329345670988258",
+      "text": "Meet Allo! 👋\n\nYour friendly neighborhood font, with variable weight and roundness, automatic optical sizing, true obliques, clever and stylish alternates, and loads more thoughtful features and details.\n\nFree & open source: https://allo.joshpuckett.me"
+    },
+    "links": [
+      {
+        "label": "Allo font",
+        "url": "https://allo.joshpuckett.me"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2122344454636081317/01.mp4",
+        "width": 1280,
+        "height": 718,
+        "poster": "media/2122344454636081317/01-poster.jpg",
+        "alt": "From quoted post by @joshpuckett"
+      }
+    ],
+    "tags": [
+      "fonts",
+      "typography",
+      "open-source"
+    ]
+  },
+  {
+    "id": "2103883157066109314",
+    "handle": "minagishl",
+    "authorName": "みなぎし",
+    "avatar": "media/2103883157066109314/avatar.jpg",
+    "date": "2026-09-26T16:23:27Z",
+    "url": "https://x.com/minagishl/status/2103883157066109314",
+    "category": "Typography",
+    "kind": "tip",
+    "title": "Font find: WDXL Lubrifont JP N",
+    "tips": [
+      "A font find: WDXL Lubrifont JP N on Google Fonts (https://fonts.google.com/specimen/WDXL+Lubrifont+JP+N)."
+    ],
+    "text": "今日見つけたいいフォント\nhttps://fonts.google.com/specimen/WDXL+Lubrifont+JP+N",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "fonts.google.com/specimen/WDXL+Lubrifont+JP+N",
+        "url": "https://fonts.google.com/specimen/WDXL+Lubrifont+JP+N"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2103883157066109314/card.png",
+        "width": 800,
+        "height": 419,
+        "alt": "Link preview: WDXL Lubrifont JP N - Google Fonts",
+        "linkPreview": true
+      }
+    ],
+    "tags": [
+      "fonts",
+      "typography",
+      "japanese"
+    ]
+  },
+  {
+    "id": "2136430529176088723",
+    "handle": "NateWatkin",
+    "authorName": "Nate",
+    "avatar": "media/2136430529176088723/avatar.jpg",
+    "date": "2026-12-25T11:55:05Z",
+    "url": "https://x.com/NateWatkin/status/2136430529176088723",
+    "category": "Colour & Surfaces",
+    "kind": "tip",
+    "title": "Animate colour transitions in OKLCH",
+    "tips": [
+      "Interpolate animated colour transitions in OKLCH rather than sRGB. The blue goes muddy mid-transition in sRGB, while OKLCH keeps a crisp ramp. A small easing-curve adjustment helps too. (Video demo of Fabric's toolbar.)"
+    ],
+    "text": "Adding a little delight to Fabric's toolbar. \n\nOKLCH colors (and a little easing curve adjustment) can really help clean up your animated transitions. Notice the blue colors get muddy during the sRGB transition, but OKLCH gives it a crisp color ramp.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2136430529176088723/01.mp4",
+        "width": 1600,
+        "height": 900,
+        "poster": "media/2136430529176088723/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "oklch",
+      "color",
+      "animation",
+      "css"
+    ]
+  },
+  {
+    "id": "2132510977698783668",
+    "handle": "emilkowalski",
+    "authorName": "Emil Kowalski",
+    "avatar": "media/2132510977698783668/avatar.jpg",
+    "date": "2026-12-14T16:20:11Z",
+    "url": "https://x.com/emilkowalski/status/2132510977698783668",
+    "category": "Colour & Surfaces",
+    "kind": "tip",
+    "title": "mix-blend-mode: plus-lighter for text on colour",
+    "tips": [
+      "Opacity blends text into the background and can look muddy. mix-blend-mode: plus-lighter adds the text colour to the background, so it behaves more like light."
+    ],
+    "text": "A little design detail I love: using mix-blend-mode: plus-lighter on text over colored backgrounds.\n\nOpacity mixes text and background colors which can look muddy. Plus-lighter adds the text color to the background, making it behave more like light.\n\nOpacity vs plus-lighter:",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2132510977698783668/01.mp4",
+        "width": 1280,
+        "height": 1280,
+        "poster": "media/2132510977698783668/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "css",
+      "blend-modes",
+      "color"
+    ]
+  },
+  {
+    "id": "2135139432772641096",
+    "handle": "batukrskl",
+    "authorName": "Batuhan",
+    "avatar": "media/2135139432772641096/avatar.jpg",
+    "date": "2026-12-21T22:24:44Z",
+    "url": "https://x.com/batukrskl/status/2135139432772641096",
+    "category": "Colour & Surfaces",
+    "kind": "tip",
+    "title": "/blended-strokes: 0.5px translucent outside strokes",
+    "tips": [
+      "A card's edge should blend into its shadow. Replace an opaque inside border with a 0.5px translucent outside stroke: black at about 10% (8–12%) on light surfaces, white at about 10% on dark surfaces. Use a 1px fallback at 1×.",
+      "In CSS, draw it as the first shadow in the stack: box-shadow: 0 0 0 var(--stroke-width) var(--stroke-color), <elevation>, with border: 0. In Tailwind, use an outer ring. In Figma, add an outside 0.5 stroke.",
+      "Keep keyboard focus as its own visible outline. Keep input geometry stable, and make sure no ancestor clips the outside stroke."
+    ],
+    "text": "./engineering the design\n\nnew skill\n/blended-strokes\n\na card's edge should blend into its shadow.\n\nthis skill gives your agent a 0.5px translucent outside stroke that blends with elevation, with a 1x fallback and rules for css, tailwind, figma, and dark mode.\n\nhttp://itsbatu.com/skills/blended-strokes/",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "itsbatu.com/skills/blended-strokes",
+        "url": "http://itsbatu.com/skills/blended-strokes/"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2135139432772641096/01.mp4",
+        "width": 1920,
+        "height": 1080,
+        "poster": "media/2135139432772641096/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "borders",
+      "shadows",
+      "css",
+      "agent-skills"
+    ]
+  },
+  {
+    "id": "2129941870851850332",
+    "handle": "pqoqubbw",
+    "authorName": "dmytro",
+    "avatar": "media/2129941870851850332/avatar.jpg",
+    "date": "2026-12-07T14:11:29Z",
+    "url": "https://x.com/pqoqubbw/status/2129941870851850332",
+    "category": "Colour & Surfaces",
+    "kind": "tip",
+    "title": "Drawing 0.5px shadows correctly",
+    "tips": [
+      "\"0.5px shadows are the most beautiful thing in web, but nobody draws them right.\" The post gives no method. In the replies, @jakubkrehel notes that 0.5px only renders cleanly when it lands on a whole device pixel, and otherwise rounds to 1 or 2 pixels. @HairlineUI says it uses 0.5px only for inset top highlights and keeps outer edges at 1px with about 6% alpha, so 1× displays and fractional Windows scaling don't lose a side. This pairs with /blended-strokes above."
+    ],
+    "text": "0.5px shadows are the most beautiful thing in web, but nobody draws them right",
+    "quotedPost": null,
+    "links": [],
+    "media": [],
+    "tags": [
+      "shadows",
+      "css",
+      "pixel-density"
+    ]
+  },
+  {
+    "id": "2133739294540144934",
+    "handle": "rsms",
+    "authorName": "Rasmus Andersson",
+    "avatar": "media/2133739294540144934/avatar.jpg",
+    "date": "2026-12-18T01:41:05Z",
+    "url": "https://x.com/rsms/status/2133739294540144934",
+    "category": "Colour & Surfaces",
+    "kind": "tip",
+    "title": "Smooth (continuous) corners vs circular corners",
+    "tips": [
+      "\"little details\": the image compares \"Original circular corners\" with \"Smooth corners\" (squircle-style continuous corners) on rounded rectangles, circles and pills. Use continuous/smooth corner curves for a softer, more refined edge. (Image-only tip.)"
+    ],
+    "text": "little details",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2133739294540144934/01.jpg",
+        "width": 2364,
+        "height": 860
+      }
+    ],
+    "tags": [
+      "corners",
+      "squircles",
+      "shapes"
+    ]
+  },
+  {
+    "id": "2117250002216964260",
+    "handle": "alexcarp_me",
+    "authorName": "Alex Carpenter",
+    "avatar": "media/2117250002216964260/avatar.jpg",
+    "date": "2026-11-02T13:38:31Z",
+    "url": "https://x.com/alexcarp_me/status/2117250002216964260",
+    "category": "Colour & Surfaces",
+    "kind": "tip",
+    "title": "Sharpie texture from gradient + turbulence",
+    "tips": [
+      "Combine a gradient with turbulence (for example an SVG feTurbulence filter) to get a hand-drawn, sharpie-like texture. (Experiment, image.)"
+    ],
+    "text": "experimenting.\n\ngradient + turbulence to make it sharpie like.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2117250002216964260/01.jpg",
+        "width": 2786,
+        "height": 2588
+      },
+      {
+        "type": "image",
+        "src": "media/2117250002216964260/02.jpg",
+        "width": 2784,
+        "height": 2618
+      }
+    ],
+    "tags": [
+      "texture",
+      "svg-filters",
+      "gradients"
+    ]
+  },
+  {
+    "id": "2111383736243859714",
+    "handle": "MichaelFilipiuk",
+    "authorName": "Michael Filipiuk",
+    "avatar": "media/2111383736243859714/avatar.jpg",
+    "date": "2026-10-17T09:08:04Z",
+    "url": "https://x.com/MichaelFilipiuk/status/2111383736243859714",
+    "category": "Layout & UI",
+    "kind": "tip",
+    "title": "If the app feels off, it's probably the spacing",
+    "tips": [
+      "\"If the app feels off but you're not sure why, it's probably the spacing.\""
+    ],
+    "text": "Design tip:\n\nIf the app feels off but you're not sure why, it's probably the spacing.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2111383736243859714/01.mp4",
+        "width": 1440,
+        "height": 1080,
+        "poster": "media/2111383736243859714/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "spacing",
+      "layout"
+    ]
+  },
+  {
+    "id": "2123436784700870859",
+    "handle": "faydkr",
+    "authorName": "fay",
+    "avatar": "media/2123436784700870859/avatar.jpg",
+    "date": "2026-11-19T15:22:35Z",
+    "url": "https://x.com/faydkr/status/2123436784700870859",
+    "category": "Layout & UI",
+    "kind": "tip",
+    "title": "Small decisions in a docs navbar menu",
+    "tips": [
+      "Hide sidebar / hide TOC: hiding a panel button has lower priority than actually living in the navbar directly. Put both toggles side by side in a menu with mirrored icons, so you can tell what they do without labels.",
+      "Focus: a mode designed for humans reading long pages. Hide everything but the content, and let it sit with the other layout preferences.",
+      "Theme: the usual sun, moon and computer setup has two buttons that end up doing the same thing, since system follows the OS anyway. One button does the job."
+    ],
+    "text": "a few ✨ small ✨ decisions from redesigning our docs navbar menus",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2123436784700870859/01.png",
+        "width": 2664,
+        "height": 2310
+      }
+    ],
+    "tags": [
+      "navigation",
+      "menus",
+      "ui-details"
+    ]
+  },
+  {
+    "id": "2135717470425973160",
+    "handle": "rafcespedes",
+    "authorName": "rafael",
+    "avatar": "media/2135717470425973160/avatar.jpg",
+    "date": "2026-12-23T12:41:39Z",
+    "url": "https://x.com/rafcespedes/status/2135717470425973160",
+    "category": "Layout & UI",
+    "kind": "tip",
+    "title": "Portfolio polish: real pages instead of modals",
+    "tips": [
+      "Replace modals with real pages for case studies, and keep polishing small things like font sizes and kerning. He has tweaked it almost weekly for 8–10 months."
+    ],
+    "text": "made some updates to the portfolio. no more modals, case studies are now real pages. plus small polish like font sizes and kerning\n\nbelieve it or not i've been tweaking it almost every week for the last 8-10 months. it will never be done",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2135717470425973160/01.mp4",
+        "width": 1280,
+        "height": 800,
+        "poster": "media/2135717470425973160/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "portfolio",
+      "iteration"
+    ]
+  },
+  {
+    "id": "2113254050170843418",
+    "handle": "Voxyz_ai",
+    "authorName": "Vox",
+    "avatar": "media/2113254050170843418/avatar.jpg",
+    "date": "2026-10-22T13:00:02Z",
+    "url": "https://x.com/Voxyz_ai/status/2113254050170843418",
+    "category": "Layout & UI",
+    "kind": "tip",
+    "title": "AGENTS.md rules against UI slop",
+    "tips": [
+      "\"Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout.\"",
+      "\"Make the best decision that will elevate all three: the user experience (UX), developer experience (DX), and agent experience (AX) always, without breaking anything.\""
+    ],
+    "text": "Vibecoders, 𝗜'𝗺 𝗯𝗲𝗴𝗴𝗶𝗻𝗴 𝘆𝗼𝘂, add these two lines to your AGENTS.md:\n\n\"Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout.\"\n\n\"Make the best decision that will elevate all three: the user experience (UX), developer experience (DX), and agent experience (AX) always, without breaking anything.\"",
+    "quotedPost": null,
+    "links": [],
+    "media": [],
+    "tags": [
+      "agents",
+      "agents-md",
+      "ui-copy"
+    ]
+  },
+  {
+    "id": "2112931039232328131",
+    "handle": "baptistebriel",
+    "authorName": "Baptiste Briel",
+    "avatar": "media/2112931039232328131/avatar.jpg",
+    "date": "2026-10-21T15:36:30Z",
+    "url": "https://x.com/baptistebriel/status/2112931039232328131",
+    "category": "Layout & UI",
+    "kind": "tip",
+    "title": "Add a short reel as og:video for portfolio previews",
+    "tips": [
+      "Add a short reel as og:video so link previews of your portfolio play motion instead of showing a static image."
+    ],
+    "text": "your sign to add a short reel as og:video to your portolio",
+    "quotedPost": {
+      "handle": "raunofreiberg",
+      "authorName": "rauno",
+      "url": "https://x.com/raunofreiberg/status/2112875577388712123",
+      "text": "you should be using og:video"
+    },
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2112931039232328131/01.mp4",
+        "width": 1280,
+        "height": 822,
+        "poster": "media/2112931039232328131/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "portfolio",
+      "og-video",
+      "link-previews"
+    ]
+  },
+  {
+    "id": "2107135171313209607",
+    "handle": "alexcornell",
+    "authorName": "Alex Cornell",
+    "avatar": "media/2107135171313209607/avatar.jpg",
+    "date": "2026-10-05T15:45:48Z",
+    "url": "https://x.com/alexcornell/status/2107135171313209607",
+    "category": "Layout & UI",
+    "kind": "tip",
+    "title": "The tab bar as framing in an AI app",
+    "tips": [
+      "Muse kept a tab bar even though it felt foreign for an AI app. Beyond ergonomics, it gives surface area to expose what agents can do and make it conceptually accessible (the Ideas tab shows what Muse could do, the Goals tab shows what it's doing). Don't simplify away navigation that explains the product's capabilities."
+    ],
+    "text": "A distinctive feature of Muse is the tab bar. It was one of the first things in the initial prototype, and it felt like a foreign addition for an AI app. So foreign that I recall leaving on PTO early on and leaving one instruction: \"do not remove the tab bar,\" knowing how tantalizing it would be to simplify the app by removing it.\n\nBeyond ergonomics, the tab bar’s core benefit is framing. Agents are capable of more than people realize – the tab bar provides the surface area to expose that functionality and make it conceptually (and physically) accessible. Each tab does this in its own way.\n\nIdeas is the most literal example. True to its name, the Ideas tab lists ideas from your Muse about how it can help you. This is a great way to learn about the many things Muse can do, especially for people who aren’t technical. At first the ideas are universal, but as your Muse gets to know you, its ideas become much more personalized and update frequently.\n\nIf Ideas shows you what Muse could do, the Goals tab shows you what Muse is doing – whether it’s helping you with a goal or keeping track of something. Muse does so many things that it helps to visualize it all as a kind of mutual to-do list where you can monitor status. Again this serves both a practical and conceptual benefit.\n\nMore thoughts to come, but I’m glad we kept the tab bar and I’m excited about how it will evolve time.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2107135171313209607/01.jpg",
+        "width": 2646,
+        "height": 1052
+      }
+    ],
+    "tags": [
+      "navigation",
+      "ai-apps",
+      "product-design"
+    ]
+  },
+  {
+    "id": "2135247015130894695",
+    "handle": "thdxr",
+    "authorName": "dax",
+    "avatar": "media/2135247015130894695/avatar.jpg",
+    "date": "2026-12-22T05:32:14Z",
+    "url": "https://x.com/thdxr/status/2135247015130894695",
+    "category": "Layout & UI",
+    "kind": "tip",
+    "title": "Ask pointed feedback questions",
+    "tips": [
+      "For programmers getting better at product: don't ask \"any feedback?\". You already know the tradeoffs you made, so ask pointed this-or-that, yes/no or \"what if\" questions. After a few people, what to build becomes clear. (Product craft, adjacent to design.)"
+    ],
+    "text": "for programmers trying to get better at product:\n\nyou really shouldn’t need open ended feedback like “any feedback?”\n\nwhen building the feature you know every possible tradeoff you made and what sucks about where you landed\n\nask them pointed questions to help you refine that. they should be easy this or that, yes or no, or what if questions which you might sometimes ask them to elaborate on\n\nonce you do that with a few people it should become clear what you should build",
+    "quotedPost": null,
+    "links": [],
+    "media": [],
+    "tags": [
+      "feedback",
+      "product-craft"
+    ]
+  },
+  {
+    "id": "2130970294743445794",
+    "handle": "eduardbodak",
+    "authorName": "Eduard Bodak",
+    "avatar": "media/2130970294743445794/avatar.png",
+    "date": "2026-12-10T10:18:04Z",
+    "url": "https://x.com/eduardbodak/status/2130970294743445794",
+    "category": "Motion & Interaction",
+    "kind": "tip",
+    "title": "Low-fps animation on the web",
+    "tips": [
+      "Everything the user controls runs every frame, and everything that reacts to it can run in steps. The cards follow the drag at full frame rate, while masks, the centre frame and labels are drawn at 8–12fps.",
+      "Masks jitter only while the row moves and hold still once it stops.",
+      "Labels don't fade. They hard-cut, because a fade at 8fps looks like stuttering."
+    ],
+    "text": "Low fps animations are hard to place on the web. In a slider they can easily look broken. If the cards themselves moved at 12 fps, dragging would just feel laggy. It would look like a bug.\n\nSo everything you control runs every frame and everything that reacts to it runs in steps.\n\nThe cards follow your drag at the full frame rate. Only the masks, the frame around the center card and the labels are drawn at 8-12 fps.\n\nThe masks only jitter while the row is moving. Once it stops they hold still. The frame around the center card keeps redrawing at 8 fps.\n\nThe labels don’t fade in or out. They’re either there or gone, because a fade at 8 fps looks like stuttering, while a hard cut fits the overall style better.\n\nWhatever follows your input stays smooth and low fps goes only on the things that react to it.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2130970294743445794/01.mp4",
+        "width": 1280,
+        "height": 800,
+        "poster": "media/2130970294743445794/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "animation",
+      "fps",
+      "sliders"
+    ]
+  },
+  {
+    "id": "2130204888982278342",
+    "handle": "eduardbodak",
+    "authorName": "Eduard Bodak",
+    "avatar": "media/2130204888982278342/avatar.png",
+    "date": "2026-12-08T07:36:37Z",
+    "url": "https://x.com/eduardbodak/status/2130204888982278342",
+    "category": "Motion & Interaction",
+    "kind": "tip",
+    "title": "Tie slider text to slider position",
+    "tips": [
+      "Don't give slider text its own animation, or it lags on fast drags. Compute its transform and opacity from the slider position every frame:",
+      "The text travels about 25% of its card's distance and fades out by the halfway point, for a subtle parallax."
+    ],
+    "text": "Many sliders give their text its own animation. Drag fast and it lags behind. Stop halfway and it’s already finished.\n\nInstead of running a separate animation, I calculate the text transform and opacity based on the sliders position every frame:\n\nconst { style } = label;\nconst slot = index - position;\nstyle.transform = translateY(${slot * 120}px);\nstyle.opacity = 1 - ease(Math.abs(slot) / 0.5);\n\nDrag, flick or scroll, the text always stays in sync with the slider.\n\nThe text travels around 25% of its card’s distance and fades out by the halfway point, creating a subtle parallax effect.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2130204888982278342/01.mp4",
+        "width": 1280,
+        "height": 800,
+        "poster": "media/2130204888982278342/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "sliders",
+      "animation",
+      "parallax"
+    ]
+  },
+  {
+    "id": "2117636983128461772",
+    "handle": "lorenzodossi",
+    "authorName": "Lorenzo Dossi",
+    "avatar": "media/2117636983128461772/avatar.jpg",
+    "date": "2026-11-03T15:16:15Z",
+    "url": "https://x.com/lorenzodossi/status/2117636983128461772",
+    "category": "Motion & Interaction",
+    "kind": "tip",
+    "title": "Card hover polish: parallax, counter-scale and tilt",
+    "tips": [
+      "Subtle parallax: the image is slightly zoomed inside the card and drifts against the card's movement.",
+      "A tiny scale-up on hover, with the image counter-scaled (1/scale) so it stays put.",
+      "A gentle perspective 3D tilt driven by vertical mouse speed.",
+      "The quoted post is about removing sticky hover states on mobile."
+    ],
+    "text": "Taking it from 98 to 99 (100 is off limits!):\n\n- subtle parallax: the image is slightly zoomed inside the card and drifts against its movement\n- tiny scale-up on hover, with the image counter-scaled (1/scale) so it stays put\n- gentle perspective 3D tilt driven by y mouse speed",
+    "quotedPost": {
+      "handle": "lorenzodossi",
+      "authorName": "Lorenzo Dossi",
+      "url": "https://x.com/lorenzodossi/status/2117621423338320302",
+      "text": "let's say goodbye to useless sticky hover states on mobile :)"
+    },
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2117636983128461772/01.mp4",
+        "width": 2618,
+        "height": 994,
+        "poster": "media/2117636983128461772/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "hover",
+      "parallax",
+      "cards",
+      "3d"
+    ]
+  },
+  {
+    "id": "2117701538126962767",
+    "handle": "jh3yy",
+    "authorName": "jhey ʕ•ᴥ•ʔ",
+    "avatar": "media/2117701538126962767/avatar.jpg",
+    "date": "2026-11-03T19:32:46Z",
+    "url": "https://x.com/jh3yy/status/2117701538126962767",
+    "category": "Motion & Interaction",
+    "kind": "tip",
+    "title": "CSS scroll-driven 3D sphere picker",
+    "tips": [
+      "An invisible scroller drives rotation through CSS scroll-driven animation. Only the front of the ball is built and revealed. It's a two-axis emoji-picker globe with \"most used\" along the equator. (Video breakdown.)"
+    ],
+    "text": "how it works 📚\n\nan invisible scroller drives rotation with css scroll-driven animation\n\nonly the front of the ball gets built and revealed\n\nthis clip breaks it down ↓",
+    "quotedPost": {
+      "handle": "jh3yy",
+      "authorName": "jhey ʕ•ᴥ•ʔ",
+      "url": "https://x.com/jh3yy/status/2116321049851908266",
+      "text": "emoji picker sphere 🌐\n\ntwo-axis css scroll-driven animation spins a 3D globe where \"most used\" sit along the equator ↓"
+    },
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2117701538126962767/01.mp4",
+        "width": 1280,
+        "height": 1280,
+        "poster": "media/2117701538126962767/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "css",
+      "scroll-driven-animation",
+      "3d"
+    ]
+  },
+  {
+    "id": "2103273003555402193",
+    "handle": "twoclipping",
+    "authorName": "zero",
+    "avatar": "media/2103273003555402193/avatar.jpg",
+    "date": "2026-09-24T23:58:55Z",
+    "url": "https://x.com/twoclipping/status/2103273003555402193",
+    "category": "Motion & Interaction",
+    "kind": "tip",
+    "title": "Prompt template for code-made UI motion videos",
+    "tips": [
+      "Direction: one shape, never cut. Every state is the same element morphing size, radius and colour, and content swaps with a short blur. A cursor drives changes with real clicks and drags. Light warm-grey canvas, black and white components, one UI font (Geist). Springs with at most a tiny overshoot. The camera zooms to fill the frame, and the last frame equals the first so it loops. Banned: bouncy easing, particle bursts, glows, gradients on UI chrome, mismatched icon strokes, dead time, template looks.",
+      "Structure: 120 BPM, 7 bars, something happens on every beat (button → loader → check → dynamic island → player → slider → toggle → tabs → chart → ⌘K → toast → back to button).",
+      "Build: one 1440×1440 HTML file where every style is computed from time in seek(t), with no CSS transitions or timers. Springs are closed-form step responses, summed per target change. The tab indicator's two edges ride different springs so the leading edge stretches ahead. Drags are direct manipulation and spring back on release. Find the beat grid with numpy and place UI sounds by their measured peak. Render with Playwright, 4 subframes per frame blended with ffmpeg tmix for motion blur at 60fps. Render one frame per beat first to check timing.",
+      "Gotchas: never put will-change on anything the camera scales, or text renders blurry. Text swapping inside a morphing container needs its own enter and exit timing. The last frame must match the first exactly, cursor included."
+    ],
+    "text": "opus 5.5 is f*cking cracked at motion design\n\nthis entire video is code, 0 after effects\n\nim open sourcing the prompt template for these motion designs\n\nsteal it to recreate these ↓\n\n<inputs>\nAsk me for: 8 to 12 UI states I want the shape to become (e.g. button, loader, player, slider, toggle, tabs, chart, command palette, toast), pure black and white or one accent color, and a royalty-free song around 120 BPM (e.g. Mixkit, free for commercial use).\n</inputs>\n\n<direction>\nDribbble-level UI motion. One shape, never cut: every state is the same element morphing its size, radius and color while its content swaps with a short blur. A cursor drives every change with real clicks and drags. Light warm-gray canvas, black and white components, one clean UI font (Geist). Springs everywhere, a tiny overshoot at most. The camera zooms so each state fills the frame. The last frame is the first frame, so it loops.\nBanned: bouncy easing, particle bursts, glows, gradients on UI chrome, mismatched icon strokes, dead time, anything that looks like a template.\n</direction>\n\n<structure>\n120 BPM, 7 bars, something happens on every beat.\nButton → loader → check → dynamic island → music player with a play/pause morph → scrub the progress bar → it becomes a volume slider that stretches when dragged past max → a toggle flips on the beat → the knob becomes a liquid tab indicator → the tabs open into a chart that draws itself, with a tooltip on hover → it collapses into ⌘K → type to filter → enter → toast → back to the button.\n</structure>\n\n<build>\n1. One HTML file, square 1440x1440. Every style is computed from time inside seek(t): no CSS transitions, no timers, no state carried between frames.\n2. Springs are closed-form step responses. A value that changes target many times is the sum of one spring per change, so it stays a pure function of time.\n3. The tab indicator's two edges ride different springs, so the leading edge stretches ahead of the trailing one. Same trick for the toggle knob.\n4. Drags are direct manipulation: while the cursor is held, the value is computed from its position. On release it springs back from wherever it was.\n5. Analyze the song with numpy for the beat grid and start on a downbeat. Place every UI sound by its measured peak.\n6. Render with Playwright: 4 subframes per frame, blended with ffmpeg tmix for motion blur at 60fps.\n7. Render one frame per beat before the full render. Fix anything off the grid, cramped or hard to read.\n</build>\n\n<gotchas>\nNever put will-change on anything the camera scales or the text renders blurry. Text that swaps inside a morphing container needs its own enter and exit timing or it overlaps. Make the last frame identical to the first, cursor position and speed included, or the loop stutters.\n</gotchas>\n\n<start>\nAsk me for the inputs, then show me the state list on the beat grid before you write any code.\n</start>",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2103273003555402193/01.mp4",
+        "width": 1440,
+        "height": 1440,
+        "poster": "media/2103273003555402193/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "motion-design",
+      "prompts",
+      "springs",
+      "rendering"
+    ]
+  },
+  {
+    "id": "2115113306440491365",
+    "handle": "jakubkrehel",
+    "authorName": "Jakub Krehel",
+    "avatar": "media/2115113306440491365/avatar.jpg",
+    "date": "2026-10-27T16:08:03Z",
+    "url": "https://x.com/jakubkrehel/status/2115113306440491365",
+    "category": "Motion & Interaction",
+    "kind": "tip",
+    "title": "/explain-interface: reverse-engineer web interactions",
+    "tips": [
+      "Run /explain-interface to learn how a web interaction is built instead of digging through DevTools. It works even better paired with the Chrome DevTools MCP. The screenshot breaks down a copy-button icon swap: exit goes opacity 1→0, scale 1→0.25, blur 0→4px, and enter reverses it. It uses Motion AnimatePresence mode=\"popLayout\" with a keyed m.span, a spring with bounce 0 and duration 300ms, and initial={false}."
+    ],
+    "text": "Whenever I want to learn how something on the web works, I run /explain-interface. Instead of browsing DevTools, I just ask.\n\nIt’s even better when you pair it with the Chrome DevTools MCP.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2115113306440491365/01.png",
+        "width": 1798,
+        "height": 2164
+      }
+    ],
+    "tags": [
+      "agent-skills",
+      "motion",
+      "devtools"
+    ]
+  },
+  {
+    "id": "2128553627342282854",
+    "handle": "JohnPhamous",
+    "authorName": "JohnPhamous",
+    "avatar": "media/2128553627342282854/avatar.png",
+    "date": "2026-12-03T18:15:06Z",
+    "url": "https://x.com/JohnPhamous/status/2128553627342282854",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "Vercel design.md update (already in the saved collection)",
+    "tips": [
+      "An update to Vercel's design.md so it handles more scenarios, with one-shot results that make a good starting point. Already in the Coding insights skill and in design-skills (guides/vercel-design)."
+    ],
+    "text": "update to https://vercel.com/design.md to handle more scenarios\n\nbelow are 1-shots, not perfect but a great starting point",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "vercel.com/design.md",
+        "url": "https://vercel.com/design.md"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2128553627342282854/01.mp4",
+        "width": 1920,
+        "height": 1080,
+        "poster": "media/2128553627342282854/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "design-md",
+      "agents",
+      "ai-design"
+    ]
+  },
+  {
+    "id": "2116607912735130006",
+    "handle": "jalcowastaken",
+    "authorName": "justin (jalco) levine",
+    "avatar": "media/2116607912735130006/avatar.jpg",
+    "date": "2026-10-31T19:07:05Z",
+    "url": "https://x.com/jalcowastaken/status/2116607912735130006",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "Keep a personal UI lab; Stageshow skill",
+    "tips": [
+      "Anyone who works on interfaces should keep a personal \"lab\" or scratch pad for building components and tuning interactions, and curate it as a personal library to revisit. The quoted post is Benji Taylor's Stageshow skill for faux UI stills, animations and bento grids: npx skills add benjitaylor/skills --skill stageshow."
+    ],
+    "text": "I HIGHLY recommend anyone who works on interfaces has a personal \"lab\" or scratch pad they go to for creating components or tuning interactions.  use it as a place to curate your own personal library, i regularly revisit this. using Benji's work as a base (example output using something i built earlier):",
+    "quotedPost": {
+      "handle": "benjitaylor",
+      "authorName": "Benji Taylor",
+      "url": "https://x.com/benjitaylor/status/2116593247854453244",
+      "text": "Stageshow: a skill that helps your agent make better faux UI stills, animations, bento grids, and more. \n\nnpx skills add benjitaylor/skills --skill stageshow"
+    },
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2116607912735130006/01.mp4",
+        "width": 966,
+        "height": 720,
+        "poster": "media/2116607912735130006/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "ui-lab",
+      "agent-skills",
+      "prototyping"
+    ]
+  },
+  {
+    "id": "2115155579488583948",
+    "handle": "felixleezd",
+    "authorName": "Felix Lee",
+    "avatar": "media/2115155579488583948/avatar.jpg",
+    "date": "2026-10-27T18:56:02Z",
+    "url": "https://x.com/felixleezd/status/2115155579488583948",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "An AI chief design engineer weekly loop",
+    "tips": [
+      "A weekly agent loop: turn analytics drop-offs into one design to approve (in Paper), study the best apps, write each idea up in Linear with the problem and the fix, flag when a design is good enough to stop polishing, and wait for the human's pick before shipping. He reports +22% engagement and +10% traffic."
+    ],
+    "text": "I don't use Figma anymore.\n\nGrok bot is our chief design engineer.\n\nI didn't hire anyone. I set up a grok bot on @bot and gave it a title: chief design engineer.\n\nIt doesn't ship for me. I still approve every design, but it does basically everything else.\n\nLast week, it dug through our data, found two design flaws, and shipped an update.\n\nSince shipping:\n\nOur platform engagement grew by +22%\nTraffic quickly grew by 10%.\n\nHere's what it actually does every week:\n\n- turns drop-offs in our analytics into one design for me to approve on @paper\n- studies the best apps to see what's working\n- writes up every idea in @linear with the problem and the fix\n- tells me when a design is good enough so i don't overpolish it\n- waits for my pick before anything ships\n\nIt's not magic. some designs are meh and I tell it so.\n\nI just pick one.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2115155579488583948/01.png",
+        "width": 482,
+        "height": 617,
+        "alt": "A blue, cartoonish character with a smiling face is labeled \"Chief Design Engineer\" by Felix, promoting an AI design tool for founders."
+      },
+      {
+        "type": "image",
+        "src": "media/2115155579488583948/02.png",
+        "width": 591,
+        "height": 679,
+        "alt": "A digital interface outlines design instructions and memories for a product design partner, focusing on streamlined approval processes."
+      }
+    ],
+    "tags": [
+      "agents",
+      "ai-design",
+      "workflow"
+    ]
+  },
+  {
+    "id": "2111088513764520054",
+    "handle": "lennysan",
+    "authorName": "Lenny Rachitsky",
+    "avatar": "media/2111088513764520054/avatar.jpg",
+    "date": "2026-10-16T13:34:58Z",
+    "url": "https://x.com/lennysan/status/2111088513764520054",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "Stripe's Head of Design: stop creating zombie UIs",
+    "tips": [
+      "Four ideas for raising the ceiling with AI, not just the floor: have a point of view, encode your standards into the machine, don't confuse done with good, and unleash creativity and artistry."
+    ],
+    "text": "Head of Design at Stripe on how to stop creating zombie UIs",
+    "quotedPost": {
+      "handle": "lil_dill",
+      "authorName": "Katie Dill",
+      "url": "https://x.com/lil_dill/status/2110769497422631234",
+      "text": "If we only use AI to make the things that we already make, just faster, then we're definitely missing out on the most interesting part.\n\nFrom my talk at @lennysan’s Summit, here are four ideas for raising the ceiling, not just the floor:\n\n- Have a point of view [5:38]\n- Encode your standards into the machine [9:07]\n- Don't confuse done with good [12:21]\n- Unleash creativity and artistry [16:19]\n\nFull talk here: https://youtu.be/GLvFTMtw4Jk?si=-5TsYAjoFtgJBUS4"
+    },
+    "links": [
+      {
+        "label": "Full talk (YouTube)",
+        "url": "https://youtu.be/GLvFTMtw4Jk?si=-5TsYAjoFtgJBUS4"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2111088513764520054/01.mp4",
+        "width": 1280,
+        "height": 720,
+        "poster": "media/2111088513764520054/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "ai-design",
+      "design-leadership",
+      "talks"
+    ]
+  },
+  {
+    "id": "2135181513482543401",
+    "handle": "joshpuckett",
+    "authorName": "joshpuckett",
+    "avatar": "media/2135181513482543401/avatar.jpg",
+    "date": "2026-12-22T01:11:57Z",
+    "url": "https://x.com/joshpuckett/status/2135181513482543401",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "Care and iteration over quick demos",
+    "tips": [
+      "Quoting: \"Slop\" isn't how it looks but how quickly it was made and abandoned. Josh adds that continual iteration and refinement are still required to make something great, and that makers should weigh the maintenance burden of what they share."
+    ],
+    "text": "There's a lot of truth in this. \n\nI think for many of us, as hobbyists or creatives, it's appealing to share demos or quick little projects, but I'm trying to be more mindful of the weight of maintenance next year. \n\nI believe continual iteration and refinements is still required to make something great. and I did pretty ok at that this year, but look forward to doubling down in 2027.",
+    "quotedPost": {
+      "handle": "vanschneider",
+      "authorName": "van Schneider",
+      "url": "https://x.com/vanschneider/status/2135162531014701252",
+      "text": "“Slop” isn’t how it looks, but how quickly it was made and then abandoned again. \n\nMost people currently create for a quick like. Everything is a demo now. But barely anyone sticks with something for longer than even a week, at most. Everything is abandoned the moment it was shared.\n\nI still think you can sense care, vision, persistence, but it’s harder to find now. And it will be like this for a while. We’re in a period of lavish experimentation.\n\nIf I see a game demo now online that has the quality of a AAA Cyberpunk game I couldn’t care less. Everyday I’m less impressed with anything, but I believe right now this is just part of the great transition. \n\nWe already made code meaningless, and now it’s digital visuals and eye candy. Once we’re done and through with it, we will enter the next phase again: Building meaning and solving real problems 🖤"
+    },
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2135181513482543401/01.jpg",
+        "width": 1780,
+        "height": 1516
+      }
+    ],
+    "tags": [
+      "iteration",
+      "craft",
+      "slop"
+    ]
+  },
+  {
+    "id": "2118242347540488590",
+    "handle": "hewarsaber",
+    "authorName": "Hewar",
+    "avatar": "media/2118242347540488590/avatar.jpg",
+    "date": "2026-11-05T07:21:45Z",
+    "url": "https://x.com/hewarsaber/status/2118242347540488590",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "Fundamentals first, then master one tool",
+    "tips": [
+      "Learn typography (styles and weights, tracking, pairing, line height, type scale), contrast, visual hierarchy, layout and composition (grids, alignment, proximity, balance), colour theory (hue, saturation, value, harmony, palettes) and spacing (scales, padding and margins, whitespace).",
+      "Master one tool, Figma: frames and constraints, layout grids, auto layout, text and colour styles, components and variants, variables, pen tool, masks. Use AI for prototyping."
+    ],
+    "text": "Here's what I recommend:\nMaster the fundamentals + one tool\n\nFundamentals to learn first:\n\n- Typography\n-- Font styles and weights\n-- Tracking\n-- Font pairing\n-- Line height\n-- Type scale\n\n- Contrast\n\n- Visual hierarchy\n\n- Layout and composition\n-- Grids\n-- Alignment\n-- Proximity\n-- Balance\n\n- Color theory\n-- Hue, saturation and value\n-- Color harmony\n-- Building a palette\n\n- Spacing\n-- Spacing scales\n-- Padding and margins\n-- Whitespace\n\nThe one tool: Figma\n\n- Frames and constraints\n- Layout grids\n- Auto layout\n- Text and color styles\n- Components and variants\n- Variables\n- Pen tool\n- Masks\n\nFor prototyping, just use AI\n\nOnce you've mastered these, you'll use Figma less and less. For now, the focus is mastering them",
+    "quotedPost": {
+      "handle": "hewarsaber",
+      "authorName": "Hewar",
+      "url": "https://x.com/hewarsaber/status/2117274682269307379",
+      "text": "Open discussion for designers\n\nI tell new designers to learn the fundamentals first, like contrast and visual hierarchy\n\nBut what tool should they master first, before getting into the whole mess of workflows we use these days?\n\nI get asked this a lot, and I want to hear everyone's take"
+    },
+    "links": [],
+    "media": [],
+    "tags": [
+      "fundamentals",
+      "figma",
+      "learning"
+    ]
+  },
+  {
+    "id": "2133978481692479805",
+    "handle": "bridgerto",
+    "authorName": "Bridger Tower",
+    "avatar": "media/2133978481692479805/avatar.png",
+    "date": "2026-12-18T17:31:32Z",
+    "url": "https://x.com/bridgerto/status/2133978481692479805",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "A design study list",
+    "tips": [
+      "Müller-Brockmann's Swiss grids, Bringhurst's *Elements of Typographic Style*, Dondis's *A Primer of Visual Literacy*, Albers's *Interaction of Color*, Sanzo Wada's colour combinations, Dieter Rams's Braun work, Paul Rand, IBM's Graphic Design Guide, Vignelli's NYC subway map, the SBB design system, Kenya Hara's *Designing Design*, Tufte, Susan Kare's Mac icons, Norman's affordances and signifiers, Krug's *Don't Make Me Think*, Apple's original HIG, Bret Victor's \"Inventing on Principle\", WWDC 2018 \"Designing Fluid Interfaces\", *Refactoring UI*, Teenage Engineering's hardware, the Bloomberg Terminal's density, Linear's keyboard-first UI, Stripe's docs and checkout, and Emil Kowalski's AI for UI."
+    ],
+    "text": "If you're trying to learn design, I'm begging you to study:\n\n> Josef Müller-Brockmann's Swiss grids\n> Robert Bringhurst's Elements of Typographic Style\n> Donis Dondis' A Primer of Visual Literacy\n> Josef Albers' Interaction of Color\n> Sanzo Wada's color combinations\n> Dieter Rams' Braun work\n> Paul Rand on form and function\n> IBM's Graphic Design Guide\n> Massimo Vignelli's NYC subway map\n> The SBB CFF FFS design system\n> Kenya Hara's Designing Design\n> Edward Tufte's information design\n> Susan Kare's original Mac icons\n> Don Norman's affordances and signifiers\n> Steve Krug's Don't Make Me Think\n> Apple's original Human Interface Guidelines\n> Bret Victor's Inventing on Principle\n> WWDC 2018's Fluid Interfaces talk\n> Adam Wathan & Steve Schoger's Refactoring UI\n> Teenage Engineering's hardware interfaces\n> Bloomberg Terminal's information density\n> Linear's keyboard-first UI\n> Stripe's docs and checkout\n> Emil Kowalski's AI for UI\n\nThis is what you need to be a cracked designer in 2027. What am I missing?",
+    "quotedPost": null,
+    "links": [],
+    "media": [],
+    "tags": [
+      "learning",
+      "design-canon",
+      "books"
+    ]
+  },
+  {
+    "id": "2112453063286169622",
+    "handle": "thisisgrey",
+    "authorName": "thisisgrey",
+    "avatar": "media/2112453063286169622/avatar.jpg",
+    "date": "2026-10-20T07:57:12Z",
+    "url": "https://x.com/thisisgrey/status/2112453063286169622",
+    "category": "AI Workflows & Process",
+    "kind": "tip",
+    "title": "Designing cleanly and busily",
+    "tips": [
+      "Praises Diego Aguilar Villalobos for designing \"cleanly and busily\", a lesson in keeping work simple yet rich."
+    ],
+    "text": "Diego Aguilar Villalobos is a very very talented designer who knows how to design cleanly and busily. This is a lesson I have failed to learn, keeping it simple and rich. Top guy.\n[Link↓]",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "gif",
+        "src": "media/2112453063286169622/01.mp4",
+        "width": 1280,
+        "height": 852,
+        "poster": "media/2112453063286169622/01-poster.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/2112453063286169622/02.jpg",
+        "width": 2001,
+        "height": 3000
+      },
+      {
+        "type": "image",
+        "src": "media/2112453063286169622/03.jpg",
+        "width": 2000,
+        "height": 1333
+      },
+      {
+        "type": "image",
+        "src": "media/2112453063286169622/04.jpg",
+        "width": 3000,
+        "height": 2000
+      }
+    ],
+    "tags": [
+      "inspiration",
+      "craft"
+    ]
+  },
+  {
+    "id": "2136689231883804961",
+    "handle": "EvangelionShots",
+    "authorName": "Evangelion Perfect Shots",
+    "avatar": "media/2136689231883804961/avatar.jpg",
+    "date": "2026-12-26T05:03:05Z",
+    "url": "https://x.com/EvangelionShots/status/2136689231883804961",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "The Art of Evangelion UI",
+    "tips": [
+      "\"The Art of Evangelion UI\" (video)"
+    ],
+    "text": "The Art of Evangelion UI",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2136689231883804961/01.mp4",
+        "width": 640,
+        "height": 480,
+        "poster": "media/2136689231883804961/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "ui",
+      "anime",
+      "inspiration"
+    ]
+  },
+  {
+    "id": "2136795485415633159",
+    "handle": "ayomikuhassan",
+    "authorName": "ayomiku.",
+    "avatar": "media/2136795485415633159/avatar.jpg",
+    "date": "2026-12-26T12:05:18Z",
+    "url": "https://x.com/ayomikuhassan/status/2136795485415633159",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "SIDEQUEST <fictional> sticker and graphic sheet",
+    "tips": [
+      "\"SIDEQUEST <fictional>\" sticker and graphic sheet"
+    ],
+    "text": "SIDEQUEST <fictional>",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/01.jpg",
+        "width": 1537,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/02.jpg",
+        "width": 1537,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/03.jpg",
+        "width": 1537,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/04.jpg",
+        "width": 1537,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/05.jpg",
+        "width": 1537,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/06.jpg",
+        "width": 1537,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/07.jpg",
+        "width": 1537,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2136795485415633159/08.jpg",
+        "width": 1537,
+        "height": 2048
+      }
+    ],
+    "tags": [
+      "graphic-design",
+      "stickers",
+      "branding"
+    ]
+  },
+  {
+    "id": "2136497942961766552",
+    "handle": "carlos_______b",
+    "authorName": "Carlos",
+    "avatar": "media/2136497942961766552/avatar.jpg",
+    "date": "2026-12-25T16:22:58Z",
+    "url": "https://x.com/carlos_______b/status/2136497942961766552",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "How Designers Build Taste (Talking Thursdays)",
+    "tips": [
+      "Video: \"How Designers Build Taste – Carlos Bocai\" (Talking Thursdays)."
+    ],
+    "text": "kinda gagged with the number of views on this 😲 https://youtu.be/HYaFJZyTGbQ?si=K7qIbTxH2CEwcJ1U",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "How Designers Build Taste – Carlos Bocai (YouTube)",
+        "url": "https://youtu.be/HYaFJZyTGbQ?si=K7qIbTxH2CEwcJ1U"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2136497942961766552/01.jpg",
+        "width": 1206,
+        "height": 1684
+      }
+    ],
+    "tags": [
+      "talks",
+      "taste",
+      "video"
+    ]
+  },
+  {
+    "id": "2135810258954281126",
+    "handle": "AristideBenoist",
+    "authorName": "Aristide Benoist",
+    "avatar": "media/2135810258954281126/avatar.jpg",
+    "date": "2026-12-23T18:50:21Z",
+    "url": "https://x.com/AristideBenoist/status/2135810258954281126",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Portfolio redesign in progress",
+    "tips": [
+      "portfolio redesign in progress"
+    ],
+    "text": "I have a bit of time, so I’m finally going to update my portfolio. The design is quite simple for now, but I may add a more cinematic mode later. My current one is more than 5 years old, so it’s time!\n\nI’ll be sharing some insights on Instagram, if you’re interested.🛰️",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2135810258954281126/01.mp4",
+        "width": 1600,
+        "height": 1000,
+        "poster": "media/2135810258954281126/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "portfolio",
+      "web-design"
+    ]
+  },
+  {
+    "id": "2135763784568537148",
+    "handle": "poellll",
+    "authorName": "𝔭𝔬𝔢𝔩𝔩𝔩𝔩",
+    "avatar": "media/2135763784568537148/avatar.jpg",
+    "date": "2026-12-23T15:45:41Z",
+    "url": "https://x.com/poellll/status/2135763784568537148",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Cyber form micrographic shapes",
+    "tips": [
+      "\"cyber form micrographic shapes\" collection"
+    ],
+    "text": "cyber form micrographic shapes",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/01.jpg",
+        "width": 1434,
+        "height": 1436
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/02.jpg",
+        "width": 1432,
+        "height": 1434
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/03.jpg",
+        "width": 1432,
+        "height": 956
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/04.jpg",
+        "width": 1436,
+        "height": 954
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/05.jpg",
+        "width": 1432,
+        "height": 950
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/06.jpg",
+        "width": 1434,
+        "height": 966
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/07.jpg",
+        "width": 1430,
+        "height": 954
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/08.jpg",
+        "width": 1438,
+        "height": 958
+      },
+      {
+        "type": "image",
+        "src": "media/2135763784568537148/09.jpg",
+        "width": 1428,
+        "height": 948
+      }
+    ],
+    "tags": [
+      "shapes",
+      "micrographics",
+      "graphic-design"
+    ]
+  },
+  {
+    "id": "2134676395431473246",
+    "handle": "DmitryKurash",
+    "authorName": "Dmitry Kurash",
+    "avatar": "media/2134676395431473246/avatar.jpg",
+    "date": "2026-12-20T15:44:47Z",
+    "url": "https://x.com/DmitryKurash/status/2134676395431473246",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Upcoming generative marks and animation tool",
+    "tips": [
+      "Upcoming generative marks/animation tool; SVG/JSON export discussed in the replies."
+    ],
+    "text": "You guys liked it so much, I guess I'll publish this tool in the coming week then.",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2134676395431473246/01.mp4",
+        "width": 1280,
+        "height": 1280,
+        "poster": "media/2134676395431473246/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "generative",
+      "tools",
+      "animation"
+    ]
+  },
+  {
+    "id": "2134990141609406681",
+    "handle": "rafcespedes",
+    "authorName": "rafael",
+    "avatar": "media/2134990141609406681/avatar.jpg",
+    "date": "2026-12-21T12:31:30Z",
+    "url": "https://x.com/rafcespedes/status/2134990141609406681",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "rueca identity progress",
+    "tips": [
+      "rueca identity progress"
+    ],
+    "text": "more rueca. it’s really starting to look like itself now \n\nwill start work on the website soon",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2134990141609406681/01.mp4",
+        "width": 1080,
+        "height": 1350,
+        "poster": "media/2134990141609406681/01-poster.jpg"
+      },
+      {
+        "type": "video",
+        "src": "media/2134990141609406681/02.mp4",
+        "width": 1080,
+        "height": 1350,
+        "poster": "media/2134990141609406681/02-poster.jpg"
+      },
+      {
+        "type": "video",
+        "src": "media/2134990141609406681/03.mp4",
+        "width": 1280,
+        "height": 720,
+        "poster": "media/2134990141609406681/03-poster.jpg"
+      }
+    ],
+    "tags": [
+      "branding",
+      "identity",
+      "motion"
+    ]
+  },
+  {
+    "id": "2135015002923036905",
+    "handle": "joshpuckett",
+    "authorName": "joshpuckett",
+    "avatar": "media/2135015002923036905/avatar.jpg",
+    "date": "2026-12-21T14:10:18Z",
+    "url": "https://x.com/joshpuckett/status/2135015002923036905",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "papero.dev: straighten scans and rebalance margins",
+    "tips": [
+      "papero.dev tool to straighten scans and rebalance margins"
+    ],
+    "text": "If you ever have old scans or photos you need to clean up, I made this tool publicly available.\n\nIt’s fast, free, and fully private. The engine is open sourced as well. Have fun!\n\n👉 https://papero.dev",
+    "quotedPost": {
+      "handle": "joshpuckett",
+      "authorName": "joshpuckett",
+      "url": "https://x.com/joshpuckett/status/2134693685602517383",
+      "text": "It's a magical time for people with any kind of obsession, but especially obsession over details. \n\nSpent some time this morning making a tool to straighten original scans and rebalance the margins.\n\nThank you to @bennyschudel feedback leading to this!"
+    },
+    "links": [
+      {
+        "label": "papero.dev",
+        "url": "https://papero.dev"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2135015002923036905/01.mp4",
+        "width": 1280,
+        "height": 960,
+        "poster": "media/2135015002923036905/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "tools",
+      "scans",
+      "images"
+    ]
+  },
+  {
+    "id": "2132530822125080758",
+    "handle": "benjiianc",
+    "authorName": "Benji",
+    "avatar": "media/2132530822125080758/avatar.jpg",
+    "date": "2026-12-14T17:39:03Z",
+    "url": "https://x.com/benjiianc/status/2132530822125080758",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Nolla Health component board",
+    "tips": [
+      "Nolla Health component board"
+    ],
+    "text": "The component board of @nollahealth",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2132530822125080758/01.mp4",
+        "width": 1080,
+        "height": 1080,
+        "poster": "media/2132530822125080758/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "components",
+      "design-systems",
+      "health"
+    ]
+  },
+  {
+    "id": "2130324960686010484",
+    "handle": "jrgarciadev",
+    "authorName": "Junior García",
+    "avatar": "media/2130324960686010484/avatar.jpg",
+    "date": "2026-12-08T15:33:44Z",
+    "url": "https://x.com/jrgarciadev/status/2130324960686010484",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Design systems as a service",
+    "tips": [
+      "\"design systems as a service\" (Supabase-style design system UI)"
+    ],
+    "text": "design systems as a service 🚀",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2130324960686010484/01.jpg",
+        "width": 4096,
+        "height": 2708
+      },
+      {
+        "type": "image",
+        "src": "media/2130324960686010484/02.jpg",
+        "width": 4096,
+        "height": 2708
+      }
+    ],
+    "tags": [
+      "design-systems",
+      "ui"
+    ]
+  },
+  {
+    "id": "2129457238578495530",
+    "handle": "sofiabuilds",
+    "authorName": "Sofia ⋆｡°✩",
+    "avatar": "media/2129457238578495530/avatar.jpg",
+    "date": "2026-12-06T06:05:43Z",
+    "url": "https://x.com/sofiabuilds/status/2129457238578495530",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "First app icon after 6 years as a product designer",
+    "tips": [
+      "first app icon"
+    ],
+    "text": "6 years as a product designer, and this is the first app icon I've ever made 🫪",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2129457238578495530/01.jpg",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2129457238578495530/02.jpg",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2129457238578495530/03.jpg",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2129457238578495530/04.jpg",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2129457238578495530/05.jpg",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2129457238578495530/06.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "tags": [
+      "app-icons",
+      "icons"
+    ]
+  },
+  {
+    "id": "2128121518249152572",
+    "handle": "luusssso",
+    "authorName": "lusso",
+    "avatar": "media/2128121518249152572/avatar.jpg",
+    "date": "2026-12-02T13:38:03Z",
+    "url": "https://x.com/luusssso/status/2128121518249152572",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "1980s Japanese graphic design",
+    "tips": [
+      "1980s Japanese graphic design"
+    ],
+    "text": "The graphic design coming out of Japan in the 1980s was honestly on another level",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2128121518249152572/01.jpg",
+        "width": 900,
+        "height": 1280
+      },
+      {
+        "type": "image",
+        "src": "media/2128121518249152572/02.jpg",
+        "width": 911,
+        "height": 1280
+      },
+      {
+        "type": "image",
+        "src": "media/2128121518249152572/03.jpg",
+        "width": 935,
+        "height": 1280
+      },
+      {
+        "type": "image",
+        "src": "media/2128121518249152572/04.jpg",
+        "width": 930,
+        "height": 1311
+      },
+      {
+        "type": "image",
+        "src": "media/2128121518249152572/05.jpg",
+        "width": 1438,
+        "height": 2048
+      },
+      {
+        "type": "image",
+        "src": "media/2128121518249152572/06.jpg",
+        "width": 898,
+        "height": 1269
+      },
+      {
+        "type": "image",
+        "src": "media/2128121518249152572/07.jpg",
+        "width": 892,
+        "height": 1260
+      }
+    ],
+    "tags": [
+      "graphic-design",
+      "japanese",
+      "inspiration"
+    ]
+  },
+  {
+    "id": "2126782914033848420",
+    "handle": "reathchris",
+    "authorName": "christopher",
+    "avatar": "media/2126782914033848420/avatar.jpg",
+    "date": "2026-11-28T20:58:55Z",
+    "url": "https://x.com/reathchris/status/2126782914033848420",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "\"i am designing as God intended\"",
+    "tips": [
+      "\"i am designing as God intended\" (video)"
+    ],
+    "text": "i am designing as God intended",
+    "quotedPost": {
+      "handle": "neilsonks",
+      "authorName": "neilson",
+      "url": "https://x.com/neilsonks/status/2126759010896609651",
+      "text": "@reathchris only one thing left to do\n\nhttps://x.com/maxnc/status/2126710751993708780"
+    },
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2126782914033848420/01.mp4",
+        "width": 1280,
+        "height": 890,
+        "poster": "media/2126782914033848420/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "design-process",
+      "video"
+    ]
+  },
+  {
+    "id": "2121165672054989227",
+    "handle": "yashisinghh",
+    "authorName": "Yashi Singh",
+    "avatar": "media/2121165672054989227/avatar.jpg",
+    "date": "2026-11-13T08:58:00Z",
+    "url": "https://x.com/yashisinghh/status/2121165672054989227",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "offhand: workflow automation tool UI",
+    "tips": [
+      "offhand workflow automation tool UI"
+    ],
+    "text": "offhand: workflow automation tool",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2121165672054989227/01.jpg",
+        "width": 2160,
+        "height": 2700
+      },
+      {
+        "type": "image",
+        "src": "media/2121165672054989227/02.jpg",
+        "width": 1785,
+        "height": 2526
+      },
+      {
+        "type": "image",
+        "src": "media/2121165672054989227/03.jpg",
+        "width": 1785,
+        "height": 2526
+      },
+      {
+        "type": "image",
+        "src": "media/2121165672054989227/04.jpg",
+        "width": 1190,
+        "height": 1684
+      }
+    ],
+    "tags": [
+      "ui",
+      "automation",
+      "product-design"
+    ]
+  },
+  {
+    "id": "2118733265372860826",
+    "handle": "jamesonhodge",
+    "authorName": "Jameson Hodge",
+    "avatar": "media/2118733265372860826/avatar.jpg",
+    "date": "2026-11-06T15:52:29Z",
+    "url": "https://x.com/jamesonhodge/status/2118733265372860826",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "\"I only make serious software\"",
+    "tips": [
+      "\"I only make serious software\" (video)"
+    ],
+    "text": "I only make serious software",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2118733265372860826/01.mp4",
+        "width": 720,
+        "height": 996,
+        "poster": "media/2118733265372860826/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "software",
+      "video",
+      "humour"
+    ]
+  },
+  {
+    "id": "2117603842431078463",
+    "handle": "ayushsoni_io",
+    "authorName": "Ayush Soni",
+    "avatar": "media/2117603842431078463/avatar.jpg",
+    "date": "2026-11-03T13:04:33Z",
+    "url": "https://x.com/ayushsoni_io/status/2117603842431078463",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Visualizing BEM",
+    "tips": [
+      "\"visualizing bem\""
+    ],
+    "text": "visualizing bem:",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2117603842431078463/01.png",
+        "width": 1190,
+        "height": 1684
+      },
+      {
+        "type": "image",
+        "src": "media/2117603842431078463/02.png",
+        "width": 1190,
+        "height": 1684
+      },
+      {
+        "type": "image",
+        "src": "media/2117603842431078463/03.jpg",
+        "width": 1190,
+        "height": 1684
+      },
+      {
+        "type": "image",
+        "src": "media/2117603842431078463/04.png",
+        "width": 1190,
+        "height": 1684
+      }
+    ],
+    "tags": [
+      "css",
+      "bem",
+      "visualization"
+    ]
+  },
+  {
+    "id": "2114625690415087722",
+    "handle": "9ranty",
+    "authorName": "Grant",
+    "avatar": "media/2114625690415087722/avatar.jpg",
+    "date": "2026-10-26T07:50:27Z",
+    "url": "https://x.com/9ranty/status/2114625690415087722",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Works well with Tella Motion",
+    "tips": [
+      "Works well with Tella Motion (the quoted post is unavailable)."
+    ],
+    "text": "This works pretty well with Tella Motion",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2114625690415087722/01.mp4",
+        "width": 1920,
+        "height": 1080,
+        "poster": "media/2114625690415087722/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "motion",
+      "video",
+      "tools"
+    ]
+  },
+  {
+    "id": "2114082220566860026",
+    "handle": "cabralorenzo",
+    "authorName": "Lorenzo Cabra",
+    "avatar": "media/2114082220566860026/avatar.jpg",
+    "date": "2026-10-24T19:50:53Z",
+    "url": "https://x.com/cabralorenzo/status/2114082220566860026",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Ink Bloom interactive component (bencho.dev)",
+    "tips": [
+      "Ink Bloom interactive component (bencho.dev)"
+    ],
+    "text": "Ink Bloom Interactive Component. \n\nhttps://bencho.dev",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "bencho.dev",
+        "url": "https://bencho.dev"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2114082220566860026/01.mp4",
+        "width": 1280,
+        "height": 1194,
+        "poster": "media/2114082220566860026/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "interactive",
+      "components",
+      "webgl"
+    ]
+  },
+  {
+    "id": "2113540944704180619",
+    "handle": "yashisinghh",
+    "authorName": "Yashi Singh",
+    "avatar": "media/2113540944704180619/avatar.jpg",
+    "date": "2026-10-23T08:00:03Z",
+    "url": "https://x.com/yashisinghh/status/2113540944704180619",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Concept visuals for AI simulation and computing",
+    "tips": [
+      "concept visuals for AI simulation and computing"
+    ],
+    "text": "concept visuals for ai simulation and computing",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2113540944704180619/01.mp4",
+        "width": 1308,
+        "height": 1422,
+        "poster": "media/2113540944704180619/01-poster.jpg"
+      },
+      {
+        "type": "video",
+        "src": "media/2113540944704180619/02.mp4",
+        "width": 1412,
+        "height": 1224,
+        "poster": "media/2113540944704180619/02-poster.jpg"
+      },
+      {
+        "type": "video",
+        "src": "media/2113540944704180619/03.mp4",
+        "width": 1308,
+        "height": 1422,
+        "poster": "media/2113540944704180619/03-poster.jpg"
+      },
+      {
+        "type": "video",
+        "src": "media/2113540944704180619/04.mp4",
+        "width": 1280,
+        "height": 678,
+        "poster": "media/2113540944704180619/04-poster.jpg"
+      }
+    ],
+    "tags": [
+      "concept",
+      "ai",
+      "visual-design"
+    ]
+  },
+  {
+    "id": "2113250430985900100",
+    "handle": "officecommun",
+    "authorName": "Office Commun",
+    "avatar": "media/2113250430985900100/avatar.jpg",
+    "date": "2026-10-22T12:45:39Z",
+    "url": "https://x.com/officecommun/status/2113250430985900100",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Stone app icon",
+    "tips": [
+      "stone app icon"
+    ],
+    "text": "stone app icon",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2113250430985900100/01.jpg",
+        "width": 960,
+        "height": 1080
+      },
+      {
+        "type": "image",
+        "src": "media/2113250430985900100/02.jpg",
+        "width": 960,
+        "height": 1080
+      }
+    ],
+    "tags": [
+      "app-icons",
+      "icons",
+      "3d"
+    ]
+  },
+  {
+    "id": "2111540505137885388",
+    "handle": "AristideBenoist",
+    "authorName": "Aristide Benoist",
+    "avatar": "media/2111540505137885388/avatar.jpg",
+    "date": "2026-10-17T19:31:01Z",
+    "url": "https://x.com/AristideBenoist/status/2111540505137885388",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Rust + native WebGPU, SEO-friendly web framework",
+    "tips": [
+      "Rust + native WebGPU, SEO-friendly web framework"
+    ],
+    "text": "It took me months to build the framework of my dreams. Rust on the back, front fully rendered via native WebGPU, SEO friendly.. Mah! ❤️",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2111540505137885388/01.mp4",
+        "width": 1280,
+        "height": 800,
+        "poster": "media/2111540505137885388/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "webgpu",
+      "rust",
+      "frameworks"
+    ]
+  },
+  {
+    "id": "2111383799791776021",
+    "handle": "DesignSpot_Jap",
+    "authorName": "タマケン | デザイン",
+    "avatar": "media/2111383799791776021/avatar.jpg",
+    "date": "2026-10-17T09:08:20Z",
+    "url": "https://x.com/DesignSpot_Jap/status/2111383799791776021",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Photoshop tutorial: retro print effect",
+    "tips": [
+      "Photoshop tutorial: retro print effect (レトロな印刷風)"
+    ],
+    "text": "画像をレトロな印刷風に加工する方法\n#Photoshop",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2111383799791776021/01.jpg",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "image",
+        "src": "media/2111383799791776021/02.jpg",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "image",
+        "src": "media/2111383799791776021/03.jpg",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "image",
+        "src": "media/2111383799791776021/04.jpg",
+        "width": 2400,
+        "height": 3000
+      }
+    ],
+    "tags": [
+      "photoshop",
+      "tutorial",
+      "retro"
+    ]
+  },
+  {
+    "id": "2111100136713793619",
+    "handle": "nonzeroexitcode",
+    "authorName": "daniel petho",
+    "avatar": "media/2111100136713793619/avatar.jpg",
+    "date": "2026-10-16T14:21:09Z",
+    "url": "https://x.com/nonzeroexitcode/status/2111100136713793619",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Krea agent permissions toggle",
+    "tips": [
+      "Krea agent permissions toggle"
+    ],
+    "text": "krea agent permissions toggle w/ @dsgn_aleksei",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2111100136713793619/01.mp4",
+        "width": 1440,
+        "height": 1080,
+        "poster": "media/2111100136713793619/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "ui",
+      "toggles",
+      "agents"
+    ]
+  },
+  {
+    "id": "2110979761480880182",
+    "handle": "JSummersMuir",
+    "authorName": "Jonny Summers-Muir",
+    "avatar": "media/2110979761480880182/avatar.jpg",
+    "date": "2026-10-16T06:22:49Z",
+    "url": "https://x.com/JSummersMuir/status/2110979761480880182",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Supabase keynote animations, skill coming soon",
+    "tips": [
+      "Supabase keynote animations, \"skill coming soon\""
+    ],
+    "text": "the @supabase animations used in the keynote - skill coming soon..",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2110979761480880182/01.mp4",
+        "width": 1920,
+        "height": 1080,
+        "poster": "media/2110979761480880182/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "animation",
+      "keynote",
+      "agent-skills"
+    ]
+  },
+  {
+    "id": "2109769792835948651",
+    "handle": "blueemi99",
+    "authorName": "bluedev",
+    "avatar": "media/2109769792835948651/avatar.jpg",
+    "date": "2026-10-12T22:14:50Z",
+    "url": "https://x.com/blueemi99/status/2109769792835948651",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Sea-glass UI material concept for Google",
+    "tips": [
+      "sea-glass UI material concept for Google"
+    ],
+    "text": "Made this concept of how this could look like with current Google's UI but changed style",
+    "quotedPost": {
+      "handle": "SLKVinyl",
+      "authorName": "SLK15",
+      "url": "https://x.com/SLKVinyl/status/2108697919129883087",
+      "text": "I think Google could find success in making sea glass the next UI material for Material Design 4"
+    },
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2109769792835948651/01.mp4",
+        "width": 1280,
+        "height": 720,
+        "poster": "media/2109769792835948651/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "materials",
+      "ui",
+      "concept"
+    ]
+  },
+  {
+    "id": "2109691852907847874",
+    "handle": "_kejk",
+    "authorName": "Karl",
+    "avatar": "media/2109691852907847874/avatar.jpg",
+    "date": "2026-10-12T17:05:08Z",
+    "url": "https://x.com/_kejk/status/2109691852907847874",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "mmeshy gradient tool launch",
+    "tips": [
+      "mmeshy gradient tool launch"
+    ],
+    "text": "Nice",
+    "quotedPost": {
+      "handle": "eyexayuh",
+      "authorName": "Isaiah",
+      "url": "https://x.com/eyexayuh/status/2109660432713830509",
+      "text": "the gradient tool is out! and man, i'm so touched by all the overwhelming support i got for it last week... if you have any suggestions for mmeshy, rip me apart in the comments! SOUND ONNNN 🗣️\n\nhttps://mmeshy.com"
+    },
+    "links": [
+      {
+        "label": "mmeshy",
+        "url": "https://mmeshy.com"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2109691852907847874/01.mp4",
+        "width": 1200,
+        "height": 900,
+        "poster": "media/2109691852907847874/01-poster.jpg",
+        "alt": "From quoted post by @eyexayuh"
+      }
+    ],
+    "tags": [
+      "gradients",
+      "tools"
+    ]
+  },
+  {
+    "id": "2109612974550012273",
+    "handle": "manwon_man",
+    "authorName": "만원만 l manwonman",
+    "avatar": "media/2109612974550012273/avatar.jpg",
+    "date": "2026-10-12T11:51:42Z",
+    "url": "https://x.com/manwon_man/status/2109612974550012273",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Retro-feel game character select design",
+    "tips": [
+      "retro-feel game character select design"
+    ],
+    "text": "아 이런 옛날 느낌의 디자인이 참 좋음.. 게임 캐릭터 선택창이 이렇게 예쁘면 선택 못하지!! 노이즈나 색감도 너무 좋다\n\nhttps://www.instagram.com/ahheenngg/",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "instagram.com/ahheenngg/",
+        "url": "https://www.instagram.com/ahheenngg/"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2109612974550012273/01.mp4",
+        "width": 960,
+        "height": 720,
+        "poster": "media/2109612974550012273/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "retro",
+      "game-ui",
+      "inspiration"
+    ]
+  },
+  {
+    "id": "2109577771148280271",
+    "handle": "gwamoleipstop",
+    "authorName": "뭐해먹고사냐🫠",
+    "avatar": "media/2109577771148280271/avatar.jpg",
+    "date": "2026-10-12T09:31:49Z",
+    "url": "https://x.com/gwamoleipstop/status/2109577771148280271",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "\"Girls\" brand identity with a tilted logo",
+    "tips": [
+      "\"Girls\" brand identity with a tilted logo"
+    ],
+    "text": "뉴뉴에서 새로운 브랜드 나왔넹....‘Girls’라는 키워드에서 출발해 기울어진 로고와 그래픽 아이덴티티로 풀어낸 게 재밌다. 소녀스러운데 안유치하고 힙하게 디자인된듯!",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2109577771148280271/01.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "media/2109577771148280271/01-poster.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/2109577771148280271/02.jpg",
+        "width": 3279,
+        "height": 4095
+      },
+      {
+        "type": "image",
+        "src": "media/2109577771148280271/03.jpg",
+        "width": 3279,
+        "height": 4095
+      },
+      {
+        "type": "image",
+        "src": "media/2109577771148280271/04.jpg",
+        "width": 2050,
+        "height": 2560
+      }
+    ],
+    "tags": [
+      "branding",
+      "identity",
+      "logos"
+    ]
+  },
+  {
+    "id": "2108251509830140401",
+    "handle": "agusegui",
+    "authorName": "Agu Seguí",
+    "avatar": "media/2108251509830140401/avatar.jpg",
+    "date": "2026-10-08T17:41:44Z",
+    "url": "https://x.com/agusegui/status/2108251509830140401",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "How the code-made Paper Mono launch video was made",
+    "tips": [
+      "how the code-made Paper Mono launch video was made"
+    ],
+    "text": "want to see how the whole Paper Mono launch video was made?\n\neverything is code but I didn't touch any of it \n\nhere we go 🔥",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2108251509830140401/01.mp4",
+        "width": 1280,
+        "height": 1032,
+        "poster": "media/2108251509830140401/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "motion-design",
+      "code",
+      "launch-video"
+    ]
+  },
+  {
+    "id": "2108165934028320836",
+    "handle": "alien69",
+    "authorName": "Ali-en",
+    "avatar": "media/2108165934028320836/avatar.jpg",
+    "date": "2026-10-08T12:01:41Z",
+    "url": "https://x.com/alien69/status/2108165934028320836",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Inspo 199",
+    "tips": [
+      "\"Inspo 199\""
+    ],
+    "text": "Inspo 199",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2108165934028320836/01.mp4",
+        "width": 720,
+        "height": 960,
+        "poster": "media/2108165934028320836/01-poster.jpg"
+      },
+      {
+        "type": "image",
+        "src": "media/2108165934028320836/02.jpg",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "type": "image",
+        "src": "media/2108165934028320836/03.jpg",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "type": "image",
+        "src": "media/2108165934028320836/04.jpg",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "tags": [
+      "inspiration"
+    ]
+  },
+  {
+    "id": "2108143417041830140",
+    "handle": "nickpyl",
+    "authorName": "Nick Pyl",
+    "avatar": "media/2108143417041830140/avatar.jpg",
+    "date": "2026-10-08T10:32:12Z",
+    "url": "https://x.com/nickpyl/status/2108143417041830140",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Personal website update (nickpyl.space)",
+    "tips": [
+      "personal website update (nickpyl.space)"
+    ],
+    "text": "Updated my personal website to give it more character and flexibility in how I share my work · https://nickpyl.space",
+    "quotedPost": null,
+    "links": [
+      {
+        "label": "nickpyl.space",
+        "url": "https://nickpyl.space"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2108143417041830140/01.mp4",
+        "width": 1280,
+        "height": 960,
+        "poster": "media/2108143417041830140/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "portfolio",
+      "web-design"
+    ]
+  },
+  {
+    "id": "2108060735439790501",
+    "handle": "ilyamiskov",
+    "authorName": "Ilya Miskov",
+    "avatar": "media/2108060735439790501/avatar.jpg",
+    "date": "2026-10-08T05:03:39Z",
+    "url": "https://x.com/ilyamiskov/status/2108060735439790501",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Portfolio WIP: how to display visual work",
+    "tips": [
+      "portfolio WIP, wondering how to display visual work"
+    ],
+    "text": "It's coming together nicely I think.\n\nStill need to think on how to display my work. I don't think case study format would work for someone like me who's primarily visual-focused.\n\nPerhaps, a randomized gallery of my work? Or structured per project/company?",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/2108060735439790501/01.jpg",
+        "width": 3436,
+        "height": 1908
+      }
+    ],
+    "tags": [
+      "portfolio",
+      "gallery"
+    ]
+  },
+  {
+    "id": "2107633916937113855",
+    "handle": "yifeic",
+    "authorName": "Yifei Chen",
+    "avatar": "media/2107633916937113855/avatar.jpg",
+    "date": "2026-10-07T00:47:38Z",
+    "url": "https://x.com/yifeic/status/2107633916937113855",
+    "category": "Showcases & Tools",
+    "kind": "reference",
+    "title": "Visual world built for Ghost",
+    "tips": [
+      "visual world built for Ghost"
+    ],
+    "text": "a little look at the visual world we built for ghost\n\nart directed by me, designed/dev-ed with @outpacestudios",
+    "quotedPost": null,
+    "links": [],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/2107633916937113855/01.mp4",
+        "width": 1280,
+        "height": 616,
+        "poster": "media/2107633916937113855/01-poster.jpg"
+      }
+    ],
+    "tags": [
+      "branding",
+      "art-direction",
+      "motion"
+    ]
+  }
+]
