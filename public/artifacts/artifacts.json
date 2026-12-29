@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "button-contact-sheet",
+    "title": "Button contact sheet",
+    "description": "A merge map of every button in a desktop app: each current button beside its replacement, and the final variants and sizes they merge into.",
+    "date": "2026-12-28",
+    "cover": { "light": "cover-light.webp", "dark": "cover-dark.webp", "width": 1280, "height": 800 }
+  }
+]

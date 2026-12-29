@@ -128,11 +128,33 @@ a {
   padding: var(--space-10) 0 var(--space-16);
 }
 
-.site-header {
+.site-bar {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: var(--space-6);
+  margin-bottom: var(--space-10);
+}
+
+.site-nav {
+  display: flex;
+  gap: var(--space-5);
+}
+
+.site-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.site-nav a[aria-current='page'] {
+  color: var(--text);
+  box-shadow: inset 0 -1px 0 var(--text);
+}
+
+.site-header {
   margin-bottom: var(--space-12);
 }
 
@@ -236,6 +258,27 @@ a {
 .gallery {
   columns: 1;
   column-gap: var(--space-5);
+}
+
+.artifact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: var(--space-5);
+}
+
+.artifact-grid .card {
+  margin: 0;
+}
+
+.artifact-grid .card-hit {
+  text-decoration: none;
+}
+
+.artifact-description {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  text-wrap: pretty;
 }
 
 .card {
@@ -668,6 +711,7 @@ a {
     padding-top: var(--space-8);
   }
 
+  .site-bar,
   .site-header {
     margin-bottom: var(--space-8);
   }

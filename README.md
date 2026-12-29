@@ -28,6 +28,16 @@ npm run verify:archive
 | `public/archive/posts.json` | All 65 posts: title, kind, category, tips, original text, quoted posts, links, tags, and local media paths |
 | `public/archive/media/<post_id>/` | Local avatar, images, videos, GIFs, and poster frames for each post |
 
+## Artifacts
+
+The Artifacts section (`#/artifacts`) lists interactive pages made with Claude. Each one is a self-contained static page in `public/artifacts/<slug>/`, with its own `index.html`, styles, script, and assets, and runs without claude.ai.
+
+To add one, put its files in `public/artifacts/<slug>/` with a light and a dark cover image, then add an entry to `public/artifacts/artifacts.json`.
+
+| Artifact | Contents |
+| --- | --- |
+| [Button contact sheet](public/artifacts/button-contact-sheet/index.html) | A merge map of every button in a desktop app, with before and after screenshots in `shots/` |
+
 ## Skills, guides, and articles
 
 | Item | Description | Source |

@@ -1,15 +1,18 @@
 import { useEffect, useMemo, useState } from 'react'
+import { Artifacts } from './components/Artifacts'
 import { Gallery } from './components/Gallery'
 import { Header } from './components/Header'
 import { Lightbox } from './components/Lightbox'
 import { TipsReader } from './components/TipsReader'
 import { Toolbar } from './components/Toolbar'
+import { useSection } from './hooks/useSection'
 import { useTheme } from './hooks/useTheme'
 import { loadPosts, matchesKind, matchesQuery } from './lib/archive'
 import type { ArchivePost, KindFilter, ViewMode } from './types'
 
 export default function App() {
   const { theme, toggleTheme } = useTheme()
+  const section = useSection()
   const [posts, setPosts] = useState<ArchivePost[]>([])
   const [error, setError] = useState<string | null>(null)
   const [kind, setKind] = useState<KindFilter>('all')
@@ -58,16 +61,19 @@ export default function App() {
     }
   }, [filtered, openId])
 
+  const onPosts = section === 'posts'
+
   return (
     <div className="page">
       <a className="skip-link" href="#main">
-        Skip to posts
+        Skip to content
       </a>
-      <Header theme={theme} onToggleTheme={toggleTheme} />
+      <Header section={section} theme={theme} onToggleTheme={toggleTheme} />
       <main id="main">
-        {error ? <p className="empty-state">{error}</p> : null}
-        {!error && posts.length === 0 ? <p className="empty-state">Loading the archive…</p> : null}
-        {posts.length > 0 ? (
+        {section === 'artifacts' ? <Artifacts theme={theme} /> : null}
+        {onPosts && error ? <p className="empty-state">{error}</p> : null}
+        {onPosts && !error && posts.length === 0 ? <p className="empty-state">Loading the archive…</p> : null}
+        {onPosts && posts.length > 0 ? (
           <>
             <Toolbar
               kind={kind}
@@ -88,7 +94,7 @@ export default function App() {
           </>
         ) : null}
       </main>
-      {openId ? (
+      {onPosts && openId ? (
         <Lightbox
           posts={filtered}
           postId={openId}

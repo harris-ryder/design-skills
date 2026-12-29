@@ -47,3 +47,13 @@ export type KindFilter = 'all' | 'tip' | 'showcase'
 export type ViewMode = 'gallery' | 'tips'
 
 export type Theme = 'light' | 'dark'
+
+export type Section = 'posts' | 'artifacts'
+
+export type Artifact = {
+  slug: string
+  title: string
+  description: string
+  date: string
+  cover: { light: string; dark: string; width: number; height: number }
+}
